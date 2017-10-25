@@ -50,3 +50,6 @@ Preferences->Settings - User 的設定檔需要加入:
  ````
 如果是使用 Linux 的可以透過 which git 找到你的 git 安裝位置，
 加入 git_binary 後面則是填入你的 Git 版本控制的安裝位置，這樣就可以啟用 Git Gutter 了。
+
+12. Project​Manager
+按 ` Ctrl + Shift + P ` 輸入 ProjectManager 關鍵字來管理 project。
