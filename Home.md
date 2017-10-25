@@ -6,5 +6,4 @@
 
 [插件推薦]
 * https://github.com/lisposter/yo-sublime-text/blob/master/manuscript/chapter5.md
-* [必備插件](http://www.cnblogs.com/feichengwulai/articles/4966303.html)
 * https://blog.miniasp.com/post/2014/01/06/Useful-tool-Sublime-Text-3-Quick-Start.aspx
