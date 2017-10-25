@@ -36,3 +36,17 @@ Using for Windows:
 * Jump to definition = Control+Windows+Alt+Up
 * Go back = Control+Windows+Alt+Left
 * Manual Code Intelligence = Control+Shift+space
+
+10. ColorPicker:
+(注意: convertToUTF8 與 ColorPicker 發生快捷鍵衝突，使得按下相同的ctrl+shift+c，ColorPicker沒有反應，convertoUTF8的預設值GBK的快捷鍵也是ctrl+shift+c。)
+(解決方法: 開啟 Sublime Text > Preferences > Browse Packages，找到 ConvertToUTF8 文件夾，這邊主要使用windows系統只修改了 Default (Windows).sublime-keymap 檔案內的 ctrl+shift+c 為 ctrl+shift+alt+c。)
+
+11. GitGutter:
+方便觀察程式碼的修改。
+
+Preferences->Settings - User 的設定檔需要加入:
+ ```
+ "git_binary": "C:\\Program Files\\Git\\bin\\git.exe"
+ ````
+如果是使用 Linux 的可以透過 which git 找到你的 git 安裝位置，
+加入 git_binary 後面則是填入你的 Git 版本控制的安裝位置，這樣就可以啟用 Git Gutter 了。
